@@ -209,99 +209,54 @@ Hasil outputnya seperti berikut ini :
 
 * Tuliskan kode HTML  untuk  menampilkan  form , dengan  action merujuk ke file biodata.php dengan method POST
 
-Contoh penulisan codenya : 
+>Penjelasan perpoint : 
 
->Penjelasan 
-<?php
-// define variables and set to empty values
-$nama = $nim = $gender = $prodi = "";   Menentukan variabel data dan mengatur data menjadi nilai kosong. Disini kita telah menentukan 4 variabel yaitu $nama,$nim,$gender,dan$prodi. Dan membuat nilai semua variabel menjadi kosong.
-
-Untuk penulisan code lengkapnya seperti berikut ini : 
-
-![image](https://user-images.githubusercontent.com/62317435/84481315-1a1c9300-acc0-11ea-90cd-1fb1cfcd655a.png)
-
-![image](https://user-images.githubusercontent.com/62317435/84481340-26085500-acc0-11ea-8a4d-791799b31a0e.png)
-
->Penjelasan singkat : 
-Dalam code tabel ini berisi <style> dimana berfungsi untuk membuat desain tabelnya. Untuk 
-dibagian php nya penjelasannya : 
-
-if ($_SERVER["REQUEST_METHOD"] == "POST") {   
-
-  $nama = test_input($_POST["nama"]); 
-
-  $nim = test_input($_POST["nim"]);
-
-  $gender = test_input($_POST["gender"]);
-
-  $prodi = test_input($_POST["prodi"]);
-
-}  $_SERVER mengirimkan tipe permintaaan atau    REQUEST METHOD yaitu “POST”
-
-$nama = test_input($post[“nama”]); itu fungsi yang digunakan sebagai rujukan validasi input. Artinya jika tidak ada komentar yang dimasukkan maka data akan kosong.
-
-function test_input($data) {
-
-  $data = trim($data);   berfungsi untuk menghapus karakter yang tidak perlu dari data input.
-
-  $data = stripslashes($data);  berfungsi untuk menghapus backslashes dari data input.
-
-  $data = htmlspecialchars($data);  berfungsi untuk mengonversi karakter khusus ke entitas HTML
-
-  return $data;
-
-}
+*Point 1 : 
+Menentukan variabel data dan mengatur data menjadi nilai kosong. Disini kita telah menentukan 4 variabel yaitu $nama,$nim,$gender,dan$prodi. Dan membuat nilai semua variabel menjadi kosong.
 
 
-Code table secara lengkap : 
+![image](https://user-images.githubusercontent.com/62317435/84555543-a45c0a00-ad47-11ea-8ada-6485c7080f3c.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481355-2c96cc80-acc0-11ea-9fcb-725b166856f2.png)
+*Point 2 : 
+$_SERVER mengirimkan tipe permintaaan atau    REQUEST METHOD yaitu “POST”. 
+$nama = test_input($post[“nama”]); itu fungsi yang digunakan sebagai rujukan validasi input. Artinya jika tidak ada komentar yang dimasukkan maka data akan kosong.
 
-<td><b>Nama<b></td>
+*Point 3 : 
 
-    <td><?php echo $nama; ?></td>   Menampilkan data yang telah dibaca oleh “Test_Input”.
+$data = trim($data); berfungsi untuk menghapus karakter yang tidak perlu dari data input.
 
-     </tr>
+$data = stripslashes($data); berfungsi untuk menghapus backslashes dari data input.
 
-![image](https://user-images.githubusercontent.com/62317435/84481373-33254400-acc0-11ea-985d-33889f22ec94.png)
-
-Hasil Outpunya sebagai berikut ini : 
-
-Disini kita mengisi data terlebih dahulu sebelum mengirim datanya.
-
-Nama = David Edy Kuncoro 
-
-NIM = 1800016058
-
-Jenis Kelamin = Laki-Laki
-
-Prodi = Sistem Informasi
-
-Kemudian klik “KIRIM”, maka data akan secara otomatis terbaca oleh “Test_Input”.
-
-![image](https://user-images.githubusercontent.com/62317435/84481394-3a4c5200-acc0-11ea-8633-88051eb6ec31.png)
-
-Setelah data terbaca oleh “Test_Input” maka data akan dipost oleh 
-<td><b>Nama<b></td>
-    <td><?php echo $nama; ?></td>  Perintah menampilkan data yang ada di“Test_Input”,
-     </tr>
-
-Seperti berikut ini 
-
-![image](https://user-images.githubusercontent.com/62317435/84481419-40dac980-acc0-11ea-8079-2ffafa690921.png)
+$data = htmlspecialchars($data); berfungsi untuk mengonversi karakter khusus ke entitas HTML
 
 
+![image](https://user-images.githubusercontent.com/62317435/84555560-aa51eb00-ad47-11ea-8d10-c0306fd75c59.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481432-459f7d80-acc0-11ea-95d3-b68f283753ec.png)
+*Point 4 : 
 
-![image](https://user-images.githubusercontent.com/62317435/84481448-4c2df500-acc0-11ea-9f6e-2e7a5ae32532.png)
+Menampilkan data yang telah dibaca oleh “Test_Input”.
 
-![image](https://user-images.githubusercontent.com/62317435/84481464-52bc6c80-acc0-11ea-8133-5dce9e1a3eca.png)
+![image](https://user-images.githubusercontent.com/62317435/84555578-b8a00700-ad47-11ea-9149-751f56be59ac.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481483-594ae400-acc0-11ea-8bc7-8e02299b98e1.png)
+![image](https://user-images.githubusercontent.com/62317435/84555586-c5bcf600-ad47-11ea-9d0b-e1ae018be7cb.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481503-6071f200-acc0-11ea-82c1-9dbbfb5fb3e6.png)
+![image](https://user-images.githubusercontent.com/62317435/84555591-cce40400-ad47-11ea-884b-7ad4ab478dfb.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481535-6b2c8700-acc0-11ea-8037-7c7d2a7bd767.png)
+![image](https://user-images.githubusercontent.com/62317435/84555600-db322000-ad47-11ea-9415-f983b5e14f3e.png)
 
-![image](https://user-images.githubusercontent.com/62317435/84481554-71bafe80-acc0-11ea-8f04-30dd4d6e1663.png)
+![image](https://user-images.githubusercontent.com/62317435/84555606-e422f180-ad47-11ea-86d0-144cf9ce70df.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555612-eab16900-ad47-11ea-8952-ed2d91e7d6ed.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555615-f0a74a00-ad47-11ea-9feb-7ec2241ecae9.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555621-f735c180-ad47-11ea-9a63-75b0d1fcdefc.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555634-0288ed00-ad48-11ea-8576-943805f3afc9.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555641-0a489180-ad48-11ea-94af-1e0d9e8ff228.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555644-13d1f980-ad48-11ea-8563-bbd031246541.png)
+
+![image](https://user-images.githubusercontent.com/62317435/84555651-1896ad80-ad48-11ea-8793-2b41408e9fea.png)
+
