@@ -2,7 +2,9 @@ Nama : David Edy Kuncoro
 
 NIM  : 1800016058
 
-Kelas Praktikum : C
+Kelas Praktikum : E
+
+Kelas Teori : C
 
 [Materi Dasar Pembelajaran PHP]
 
